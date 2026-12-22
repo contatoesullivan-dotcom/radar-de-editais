@@ -1,71 +1,71 @@
 {
-  "last_run_at": "2026-12-22T03:05:08+00:00",
+  "last_run_at": "2026-12-22T17:52:38+00:00",
   "overall": "parcial",
   "sources": {
     "agropolos": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "10 publicações reconhecidas; 0 novas"
     },
     "ppgcom": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "13 publicações reconhecidas; 0 novas"
     },
     "funcap": {
-      "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
-      "detail": "30 publicações reconhecidas; 0 novas"
+      "state": "falhou",
+      "checked_at": "2026-12-22T17:52:38+00:00",
+      "detail": "URLError: <urlopen error timed out>"
     },
     "ifce": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "2 publicações reconhecidas; 0 novas"
     },
     "mapa-ce": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "2 publicações reconhecidas; 0 novas"
     },
     "ufjf": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "3 publicações reconhecidas; 0 novas"
     },
     "ufma": {
-      "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
-      "detail": "30 publicações reconhecidas; 0 novas"
+      "state": "falhou",
+      "checked_at": "2026-12-22T17:52:38+00:00",
+      "detail": "URLError: <urlopen error timed out>"
     },
     "ufpe": {
       "state": "falhou",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "URLError: <urlopen error timed out>"
     },
     "ufmg": {
       "state": "falhou",
-      "checked_at": "2026-12-22T03:05:08+00:00",
-      "detail": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "checked_at": "2026-12-22T17:52:38+00:00",
+      "detail": "URLError: <urlopen error timed out>"
     },
     "ufba": {
       "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
+      "checked_at": "2026-12-22T17:52:38+00:00",
       "detail": "23 publicações reconhecidas; 0 novas"
     },
     "ufrn": {
-      "state": "ok",
-      "checked_at": "2026-12-22T03:05:08+00:00",
-      "detail": "3 publicações reconhecidas; 0 novas"
+      "state": "falhou",
+      "checked_at": "2026-12-22T17:52:38+00:00",
+      "detail": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "fortaleza-tce": {
-      "state": "atencao",
-      "checked_at": "2026-12-22T03:05:08+00:00",
-      "detail": "Página acessível, mas nenhum link compatível foi reconhecido; conferir estrutura"
+      "state": "falhou",
+      "checked_at": "2026-12-22T17:52:38+00:00",
+      "detail": "URLError: <urlopen error timed out>"
     },
     "pncp": {
       "state": "falhou",
-      "checked_at": "2026-12-22T03:05:08+00:00",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "checked_at": "2026-12-22T17:52:38+00:00",
+      "detail": "URLError: <urlopen error timed out>"
     }
   },
   "new_count": 0,
